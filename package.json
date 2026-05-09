@@ -1,0 +1,21 @@
+{
+  "name": "bench-landing",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Marketing / landing site for Bench",
+  "type": "module",
+  "homepage": "https://github.com/get-bench/bench-landing",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/get-bench/bench-landing.git"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "packageManager": "pnpm@9.15.4",
+  "devDependencies": {
+    "vite": "^6.4.2"
+  }
+}
